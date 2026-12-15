@@ -31,13 +31,19 @@
     <content contentuid="KHB_Vitalmins_DisplayName" version="1">Vitalmins</content>
     <content contentuid="KHB_Vitalmins_Description" version="1">Sometimes killing just really gets you going. It's like eating your vitamins. Once per turn, if your &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; kills your target, you regain [1] &lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;action point&lt;/LSTag&gt;.</content>
     <content contentuid="KHB_RaggedierClaws_DisplayName" version="1">Raggedier Claws</content>
-    <content contentuid="KHB_RaggedierClaws_Description" version="1">Your nails mustard the strength to pierce enemy resistance and immunity to Slashing damage.</content>
+    <content contentuid="KHB_RaggedierClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you chop them up ([3]) and use them as a topping.
+    &lt;br&gt;
+    Your nails mustard the strength to pierce enemy resistance and immunity to Slashing damage.</content>
     <content contentuid="KHB_RaggedierClaws_ExtraDescription" version="1">&lt;b&gt;fuck it we bhaal&lt;/b&gt;&lt;br&gt;&lt;i&gt;-Pineapple, probably&lt;/i&gt;</content>
     <content contentuid="KHB_RaggediestClaws_DisplayName" version="1">Raggediest Claws</content>
-    <content contentuid="KHB_RaggediestClaws_Description" version="1">You add twice your Strength modifier to your unarmed damage rolls.</content>
-    <content contentuid="KHB_RaggediestClaws_ExtraDescription" version="1">&lt;b&gt;mayonnaise or smth idk&lt;/b&gt;</content>
+    <content contentuid="KHB_RaggediestClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you chop them up ([3]) and use them as a topping.
+    &lt;br&gt;
+    Your nails mustard the strength to pierce enemy resistance and immunity to Slashing damage.
+    &lt;br&gt;
+    You add your Strength modifier to your unarmed damage rolls.</content>
+    <content contentuid="KHB_RaggediestClaws_ExtraDescription" version="1">&lt;b&gt;mayonnaise or some shit idk&lt;/b&gt;</content>
     <content contentuid="KHB_BloodBoiling_DisplayName" version="1">Boiling Blood</content>
-    <content contentuid="KHB_BloodBoiling_Description" version="1">Your blood roils and steams withing your veins, causing your unarmed attacks to deal an extra [1], and granting you an extra [2]m &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;.</content>
+    <content contentuid="KHB_BloodBoiling_Description" version="1">Your blood roils and steams within your veins, causing your unarmed attacks to deal an extra [1], and granting you an extra [2]m &lt;LSTag Tooltip="MovementSpeed"&gt;movement speed&lt;/LSTag&gt;.</content>
     <content contentuid="KHB_Resorber_DisplayName" version="1">Resorber</content>
     <content contentuid="KHB_Resorber_Description" version="1">So starved for blood is your spirit, even your spilt blood nourishes you, healing your rent flesh and providing Resistance to Slashing Damage.</content>
     <content contentuid="KHB_Umbrapaxic_DisplayName" version="1">Umbrapaxic</content>
