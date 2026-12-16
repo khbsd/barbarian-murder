@@ -104,7 +104,7 @@ new entry "KHB_SanguineCritical_Passive"
 		data "Properties" "Highlighted"
 		data "Conditions" "HasDamageEffectFlag(DamageFlags.Critical) and not (IsCriticalMiss() or IsMiss())"
 		data "StatsFunctorContext" "OnAttack"
-		data "StatsFunctors" "ApplyStatus(KHB_Arterial_Rupture,100,1)"
+		data "StatsFunctors" "ApplyStatus(KHB_ARTERIAL_RUPTURE,100,2)"
 
 new entry "KHB_Vitalmins_Passive"
 	type "PassiveData"

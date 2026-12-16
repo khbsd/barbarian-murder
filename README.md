@@ -11,7 +11,7 @@
 - You get some freaky joy from blood between your toes. Once per turn, when you enter a blood surface, you soak it up and regain 1 hit point.
 
 ### Hematocritic Rage
-- Let that freaky joy I was talking about loose; terrify your enemies when they realize you are not equal combatants: you are the predator, and they are the prey. Enemies within 9 become Feared for 2 rounds.
+- Let that freaky joy I was talking about loose; terrify your enemies when they realize you are not equal combatants: you are the predator, and they are the prey. Enemies within 9m must succeeed against a +1 Constitution Saving Throw or become Feared for 2 rounds.
 
 ### Ragged Claws
 - When unarmed, you gain the ability to slash your target with ragged, razor-sharp claws.
@@ -33,7 +33,7 @@
 - Let the beautiful dark twisted fantasy inside pour out in a primal, terrifying scream of sadistic savagery. Enemies within 9m take Slashing Damage equal to 2d6 + your Strength modifier, and must succeed against a +3 Constitution Saving Throw or become Feared and Ruptured for 2 turns.
 
 ### Sanguine Critical
-- When you land a Critical Hit, your target becomes Ruptured for 2 turns. At Level 12, if your Critical Hit kills your target, you regain 1 action point.
+- When you land a Critical Hit, your target becomes Ruptured for 2 turns.
 
 ### Raggedier Claws
 - Your unarmed claw attacks now ignore Resistance to Slashing damage, and count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.
@@ -61,6 +61,5 @@
 
 
 ## Level 12: 
-
 ### Raggediest Claws
 - You add your Strength modifier to your unarmed claw attack damage rolls.

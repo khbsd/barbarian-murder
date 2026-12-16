@@ -102,7 +102,7 @@ data "Properties" "Highlighted"
 data "Conditions" "HasDamageEffectFlag(DamageFlags.Critical) and not (IsCriticalMiss() or IsMiss())"
 data "BoostConditions" "HasDamageEffectFlag(DamageFlags.Critical) and not (IsCriticalMiss() or IsMiss())"
 data "StatsFunctorContext" "OnAttack"
-data "StatsFunctors" "ApplyStatus(KHB_Arterial_Rupture,100,2)"
+data "StatsFunctors" "ApplyStatus(KHB_ARTERIAL_RUPTURE,100,2)"
 data "Boosts" "DealDamage(1d4 + ProficiencyBonus, Slashing)"
 
 new entry "KHB_Vitalmins_Passive"
