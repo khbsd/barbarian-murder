@@ -6,7 +6,7 @@
 
     <!--Attacks-->
     <content contentuid="KHB_RaggedClaws_DisplayName" version="1">Ragged Claws</content>
-    <content contentuid="KHB_RaggedClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you chop them up ([3]) and use them as a topping.</content>
+    <content contentuid="KHB_RaggedClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; them up ([3]) and use them as a topping.</content>
     <content contentuid="KHB_EatYourHeartOutSlayer_DisplayName" version="1">Eat Your Heart Out</content>
     <content contentuid="KHB_EatYourHeartOutSlayer_Description" version="1">Use your jaws and claws to attempt to rip out your target's heart. They must succeed against a +[1] Constitution &lt;LSTag Tooltip="SavingThrow"&gt;Saving Throw&lt;/LSTag&gt;; on a failure, they are killed instantly. On a success, they take [2] and become &lt;LSTag Type="Status" Tooltip="KHB_AORTAL_HEMORRHAGE"&gt;Hemorrhaged&lt;/LSTag&gt;.</content>
     <content contentuid="KHB_SlayWhatYou_DisplayName" version="1">Slay What You Mean to Slay</content>
@@ -31,12 +31,12 @@
     <content contentuid="KHB_Vitalmins_DisplayName" version="1">Vitalmins</content>
     <content contentuid="KHB_Vitalmins_Description" version="1">Sometimes killing just really gets you going. It's like eating your vitamins. Once per turn, if your &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; kills your target, you regain [1] &lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;action point&lt;/LSTag&gt;.</content>
     <content contentuid="KHB_RaggedierClaws_DisplayName" version="1">Raggedier Claws</content>
-    <content contentuid="KHB_RaggedierClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you chop them up ([3]) and use them as a topping.
+    <content contentuid="KHB_RaggedierClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; them up ([3]) and use them as a topping.
     &lt;br&gt;
     Your nails mustard the strength to pierce enemy resistance and immunity to Slashing damage.</content>
     <content contentuid="KHB_RaggedierClaws_ExtraDescription" version="1">&lt;b&gt;fuck it we bhaal&lt;/b&gt;&lt;br&gt;&lt;i&gt;-Pineapple, probably&lt;/i&gt;</content>
     <content contentuid="KHB_RaggediestClaws_DisplayName" version="1">Raggediest Claws</content>
-    <content contentuid="KHB_RaggediestClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you chop them up ([3]) and use them as a topping.
+    <content contentuid="KHB_RaggediestClaws_Description" version="1">Your nails have grown to relish blood and violence as much as you do. Make two unarmed melee attacks ([1] and [2]) with your little homegrown meatcarvers. Weirdo. I bet you think pickles are good when you &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; them up ([3]) and use them as a topping.
     &lt;br&gt;
     Your nails mustard the strength to pierce enemy resistance and immunity to Slashing damage.
     &lt;br&gt;
@@ -47,7 +47,7 @@
     <content contentuid="KHB_Resorber_DisplayName" version="1">Resorber</content>
     <content contentuid="KHB_Resorber_Description" version="1">So starved for blood is your spirit, even your spilt blood nourishes you, healing your rent flesh and providing Resistance to Slashing Damage.</content>
     <content contentuid="KHB_Umbrapaxic_DisplayName" version="1">Umbrapaxic</content>
-    <content contentuid="KHB_Umbrapaxic_Description" version="1">After you kill an enemy, become &lt;LSTag Type="Status" Tooltip="INVISIBILITY"&gt;Invisible&lt;/LSTag&gt; for [1] turns.</content>
+    <content contentuid="KHB_Umbrapaxic_Description" version="1">After you kill a creature, become &lt;LSTag Type="Status" Tooltip="INVISIBILITY"&gt;Invisible&lt;/LSTag&gt; for [1] turns.</content>
     <content contentuid="KHB_Umbrapaxic_ExtraDescription" version="1">&lt;i&gt;&lt;br&gt;Lambert: I can't see a goddamn thing.&lt;br&gt;Kane: Quit griping.&lt;br&gt;Lambert: I like griping.&lt;/i&gt;</content>
 
     <!--Projectiles-->
