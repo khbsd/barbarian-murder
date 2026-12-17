@@ -42,44 +42,27 @@
                     <attribute id="Name" type="LSString" value="Hearteater"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="PassivesRemoved" type="LSString" value="UnarmouredDefence_Barbarian;RageUnlock;RecklessAttack"/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_AllClottedUp_Passive;KHB_Unlock_RaggedClaws_Passive;KHB_HematocriticRage_Unlock;KHB_BleedingEdge_Unlock;KHB_PetPalToggle;KHB_BloodVitality_Passive"/>
+                    <attribute id="PassivesAdded" type="LSString" value="KHB_AllClottedUp_Passive;KHB_Unlock_RaggedClaws_Passive;KHB_HematocriticRage_Unlock;KHB_BleedingEdge_Unlock;KHB_PetPalToggle;KHB_BloodVitality_Passive;KHB_Unlock_RupturingLeap"/>
                     <attribute id="Boosts" type="LSString" value=""/>
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="843ec01a-941d-4aeb-a14e-d65fdc4f1fe5"/>
-                </node>
-                <node id="Progression"> Hearteater 4
-                    <attribute id="Level" type="uint8" value="4"/>
-                    <attribute id="Name" type="LSString" value="Hearteater"/>
-                    <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_Unlock_RupturingLeap"/>
-                    <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
-                    <attribute id="UUID" type="guid" value="22ad89f0-74bb-453d-b1bc-7a46acde60ba"/>
                 </node>
                 <node id="Progression"> Hearteater 6
                     <attribute id="Level" type="uint8" value="6"/>
                     <attribute id="Name" type="LSString" value="Hearteater"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="PassivesRemoved" type="LSString" value="KHB_Unlock_RaggedClaws_Passive"/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_Unlock_SlayerForm_6_Passive;KHB_Unlock_SlayerForm_Dismiss_Passive;KHB_Unlock_Bloodcurdler;KHB_SanguineCritical_Passive;KHB_Unlock_RaggedierClaws_Passive"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="KHB_Unlock_RaggedClaws_Passive;KHB_BloodVitality_Passive"/>
+                    <attribute id="PassivesAdded" type="LSString" value="KHB_Unlock_SlayerForm_6_Passive;KHB_Unlock_SlayerForm_Dismiss_Passive;KHB_Unlock_RaggedierClaws_Passive;KHB_BloodVitality6_Passive"/>
                     <attribute id="Boosts" type="LSString" value=""/>
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="fd96830e-61af-4814-a421-58a0aed9e137"/>
-                </node>
-                <node id="Progression"> Hearteater 7
-                    <attribute id="Level" type="uint8" value="7"/>
-                    <attribute id="Name" type="LSString" value="Hearteater"/>
-                    <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="PassivesRemoved" type="LSString" value="KHB_BloodVitality_Passive"/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_BloodVitality7_Passive"/>
-                    <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
-                    <attribute id="UUID" type="guid" value="3f8851a3-6765-fa2a-87aa-f284c7e56289"/>
                 </node>
                 <node id="Progression"> Hearteater 9
                     <attribute id="Level" type="uint8" value="9"/>
                     <attribute id="Name" type="LSString" value="Hearteater"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="PassivesRemoved" type="LSString" value=""/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_Umbrapaxic_Passive;KHB_GiveMeYourBlood3_Passive"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="KHB_BloodVitality6_Passive"/>
+                    <attribute id="PassivesAdded" type="LSString" value="KHB_BloodVitality9_Passive;KHB_Unlock_Bloodcurdler;"/>
                     <attribute id="Boosts" type="LSString" value=""/>
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="445f6aa6-540a-4a34-8b2d-7f8a7ce3e143"/>
@@ -88,8 +71,8 @@
                     <attribute id="Level" type="uint8" value="11"/>
                     <attribute id="Name" type="LSString" value="Hearteater"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="PassivesRemoved" type="LSString" value="KHB_Unlock_SlayerForm_6_Passive;ExtraAttack;KHB_BloodVitality7_Passve"/>
-                    <attribute id="PassivesAdded" type="LSString" value="ExtraAttack_2;KHB_Unlock_SlayerForm_12_Passive;KHB_Unlock_Hearteater;KHB_BloodVitality11_Passve"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="KHB_Unlock_SlayerForm_6_Passive;ExtraAttack;"/>
+                    <attribute id="PassivesAdded" type="LSString" value="ExtraAttack_2;KHB_Unlock_SlayerForm_12_Passive;KHB_Unlock_Hearteater;"/>
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="b2a11af5-ab8e-4639-8868-ccaa8d387b6e"/>
                 </node>
