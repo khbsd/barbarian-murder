@@ -39,7 +39,7 @@
 - You get some freaky joy from blood between your toes. Once per turn, when you enter a blood surface, you soak it up and regain hit points equal to 1d6 divided by 2.
 
 ### Bloodcurdler
-- Let the beautiful dark twisted fantasy inside pour out in a primal, terrifying scream of sadistic savagery. Enemies within 9m take Slashing Damage equal to 1d10 + your Strength modifier, and must succeed against a +2 Constitution Saving Throw or become Feared and Ruptured for 2 turns.
+- Once per turn, you can let the beautiful dark twisted fantasy inside pour out in a primal, terrifying scream of sadistic savagery. Enemies within 9m take Slashing Damage equal to 1d10 + your Strength modifier, and must succeed against a +2 Constitution Saving Throw or become Feared and Ruptured for 2 turns.
 
 
 ## Level 11:

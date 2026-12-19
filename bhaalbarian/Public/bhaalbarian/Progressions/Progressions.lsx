@@ -62,7 +62,7 @@
                     <attribute id="Name" type="LSString" value="Hearteater"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="PassivesRemoved" type="LSString" value="KHB_BloodVitality6_Passive"/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_BloodVitality9_Passive;KHB_Unlock_Bloodcurdler;"/>
+                    <attribute id="PassivesAdded" type="LSString" value="KHB_BloodVitality9_Passive;KHB_Unlock_Bloodcurdler;ImprovedCritical"/>
                     <attribute id="Boosts" type="LSString" value=""/>
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="445f6aa6-540a-4a34-8b2d-7f8a7ce3e143"/>
