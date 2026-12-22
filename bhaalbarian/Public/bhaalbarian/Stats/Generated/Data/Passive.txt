@@ -103,6 +103,7 @@ new entry "KHB_SanguineCritical_Passive"
 		data "Icon" "PassiveFeature_BrutalCritical"
 		data "Properties" "Highlighted"
 		data "Boosts" "ReduceCriticalAttackThreshold(1)"
+		data "BoostConditions" "IsUnarmedMeleeAttack() and not HasWeaponInMainHand() and not HasShieldEquipped()"
 
 new entry "KHB_Vitalmins_Passive"
 	type "PassiveData"

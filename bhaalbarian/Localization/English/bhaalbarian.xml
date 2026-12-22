@@ -27,7 +27,7 @@
     <content contentuid="KHB_BloodVitalitySlayer12_Description" version="1">You get some freaky joy from blood between your big-ass clawed toes. When you enter a blood surface, you soak it up and regain [1].</content>
     <content contentuid="KHB_BloodVitality_ExtraDescription" version="1">&lt;i&gt;slurp slurp&lt;/i&gt;</content>
     <content contentuid="KHB_SanguineCritical_DisplayName" version="1">Sanguine Critical</content>
-    <content contentuid="KHB_SanguineCritical_Description" version="1">When you land a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt;, your target becomes &lt;LSTag Type="Status" Tooltip="KHB_ARTERIAL_RUPTURE"&gt;Ruptured&lt;/LSTag&gt; for [1] turns.</content>
+    <content contentuid="KHB_SanguineCritical_Description" version="1">While you do not have a weapon or shield equipped, and are attacking with &lt;LSTag Type="Spell" Tooltip="KHB_RaggedClaws_Attack"&gt; Ragged Claws&lt;/LSTag&gt;, the number you need to &lt;LSTag Tooltip="AttackRoll"&gt;roll&lt;/LSTag&gt; a &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; is reduced by 1. This effect can stack.</content>
     <content contentuid="KHB_Vitalmins_DisplayName" version="1">Vitalmins</content>
     <content contentuid="KHB_Vitalmins_Description" version="1">Sometimes killing just really gets you going. It's like eating your vitamins. Once per turn, if your &lt;LSTag Tooltip="CriticalHit"&gt;Critical Hit&lt;/LSTag&gt; kills your target, you regain [1] &lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;action point&lt;/LSTag&gt;.</content>
     <content contentuid="KHB_RaggedierClaws_DisplayName" version="1">Raggedier Claws</content>
@@ -68,7 +68,7 @@
     <content contentuid="KHB_SacrificeImWilling_Description" version="1">Prepare to sacrifice all enemies within [1]m. Marked targets are &lt;LSTag Type="Status" Tooltip="DAZED"&gt;Dazed&lt;/LSTag&gt;, &lt;LSTag Type="Status" Tooltip="KHB_ARTERIAL_RUPTURE"&gt;Ruptured&lt;/LSTag&gt; for [2] turns, and when they die, you gain a +1 bonus to &lt;LSTag Tooltip="ArmourClass"&gt;Armour Class&lt;/LSTag&gt;.</content>
     <content contentuid="KHB_SacrificeImWilling_ExtraDescription" version="1">&lt;i&gt;Most of you will die, but that's a... well, you've read the name.&lt;/i&gt;</content>
     <content contentuid="KHB_BleedingEdge_DisplayName" version="1">Bleeding Edge</content>
-    <content contentuid="KHB_BleedingEdge_Description" version="1">The scent of blood, even your own, puts you on a dangerous, delicious edge. You take [1], and until your next turn, you have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;, but enemies also have Advantage against you. At level [2] and above, this ability also restores a &lt;LSTag Type="ActionResource" Tooltip="Rage"&gt;Rage Charge&lt;/LSTag&gt;.</content>
+    <content contentuid="KHB_BleedingEdge_Description" version="1">The scent of blood, even your own, puts you on a dangerous, delicious edge. You take [1], and until your next turn, you have &lt;LSTag Tooltip="Advantage"&gt;Advantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;, but enemies also have Advantage against you.</content>
     <content contentuid="KHB_BleedingEdgeStatus_Description" version="1">&lt;i&gt;snarf snarf bark grrrrr snarf bark grrrrr ruff ruff&lt;/i&gt;</content>
 
     <!--Zone Spells-->

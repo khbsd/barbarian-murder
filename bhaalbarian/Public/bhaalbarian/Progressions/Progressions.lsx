@@ -57,31 +57,22 @@
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="fd96830e-61af-4814-a421-58a0aed9e137"/>
                 </node>
-                <node id="Progression"> Hearteater 9
-                    <attribute id="Level" type="uint8" value="9"/>
+                <node id="Progression"> Hearteater 10
+                    <attribute id="Level" type="uint8" value="10"/>
                     <attribute id="Name" type="LSString" value="Hearteater"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="PassivesRemoved" type="LSString" value="KHB_BloodVitality6_Passive"/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_BloodVitality9_Passive;KHB_Unlock_Bloodcurdler;ImprovedCritical"/>
+                    <attribute id="PassivesRemoved" type="LSString" value="KHB_BloodVitality6_Passive;KHB_Unlock_SlayerForm_6_Passive"/>
+                    <attribute id="PassivesAdded" type="LSString" value="KHB_BloodVitality9_Passive;KHB_Unlock_Bloodcurdler;KHB_Unlock_SlayerForm_12_Passive"/>
                     <attribute id="Boosts" type="LSString" value=""/>
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="445f6aa6-540a-4a34-8b2d-7f8a7ce3e143"/>
-                </node>
-                <node id="Progression"> Hearteater 11
-                    <attribute id="Level" type="uint8" value="11"/>
-                    <attribute id="Name" type="LSString" value="Hearteater"/>
-                    <attribute id="ProgressionType" type="uint8" value="1"/>
-                    <attribute id="PassivesRemoved" type="LSString" value="KHB_Unlock_SlayerForm_6_Passive;ExtraAttack;"/>
-                    <attribute id="PassivesAdded" type="LSString" value="ExtraAttack_2;KHB_Unlock_SlayerForm_12_Passive;KHB_Unlock_Hearteater;"/>
-                    <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
-                    <attribute id="UUID" type="guid" value="b2a11af5-ab8e-4639-8868-ccaa8d387b6e"/>
                 </node>
                 <node id="Progression"> Hearteater 12
                     <attribute id="Level" type="uint8" value="12"/>
                     <attribute id="Name" type="LSString" value="Hearteater"/>
                     <attribute id="ProgressionType" type="uint8" value="1"/>
                     <attribute id="PassivesRemoved" type="LSString" value="KHB_Unlock_RaggedierClaws_Passive"/>
-                    <attribute id="PassivesAdded" type="LSString" value="KHB_Unlock_RaggediestClaws_Passive;KHB_Umbrapaxic_Passive"/>
+                    <attribute id="PassivesAdded" type="LSString" value="KHB_Unlock_RaggediestClaws_Passive;KHB_Umbrapaxic_Passive;KHB_Unlock_Hearteater"/>
                     <attribute id="Boosts" type="LSString" value=""/>
                     <attribute id="TableUUID" type="guid" value="7466a2f2-fef3-47cd-a1e4-519aa5e0186e"/>
                     <attribute id="UUID" type="guid" value="0936ad3f-df96-41a6-a112-185bda4f9471"/>
